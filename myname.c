@@ -1,6 +1,8 @@
 #include <stdio.h>
 
-int main() {
-    printf("Your Name Here\n"); // Replace "Your Name Here" with your actual name
+int main()
+{
+    printf("Tasrif Khan\n");
+    printf("ID: 2410276115\n");
     return 0;
 }
